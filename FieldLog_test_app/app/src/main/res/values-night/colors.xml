@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#66BB6A</color>
+    <color name="brand_primary_dark">#0D140E</color>
+    <color name="brand_primary_container">#1E3B21</color>
+    <color name="brand_on_primary">#07210A</color>
+    <color name="brand_on_primary_container">#C8E6C9</color>
+
+    <color name="surface">#101410</color>
+    <color name="surface_variant">#232923</color>
+    <color name="on_surface">#E4E8E3</color>
+    <color name="on_surface_variant">#B2BBB2</color>
+    <color name="outline">#5E675E</color>
+    <color name="card_bg">#191F19</color>
+    <color name="card_stroke">#2C352C</color>
+    <color name="divider">#252C25</color>
+
+    <color name="synced">#7AD47E</color>
+    <color name="synced_bg">#1B331C</color>
+    <color name="pending">#FFB74D</color>
+    <color name="pending_bg">#382914</color>
+
+    <color name="outcome_sold">#7AD47E</color>
+    <color name="outcome_sold_bg">#1B331C</color>
+    <color name="outcome_follow">#FFB74D</color>
+    <color name="outcome_follow_bg">#382914</color>
+    <color name="outcome_no">#B0B8B0</color>
+    <color name="outcome_no_bg">#282E28</color>
+</resources>
